@@ -114,6 +114,10 @@ The open-source ecosystem in clinical decision support plays a critical role in 
   - **Description:** Production-proven CDSS software suite featuring `medAL-creator`—a drag-and-drop interface for clinicians to digitize clinical algorithms. Deployed across Rwanda, Tanzania, Kenya, and Senegal with over 300,000 pediatric outpatient consultations completed.
   - **License:** Open Source
 
+- **[healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)** [![GitHub_Stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=social&color=white)](https://github.com/healthvietnam/healthvietnam.com/stargazers)
+  - **Description:** Open, Zero-PHI clinical reference suite (`v1.2.0`) featuring 60 browser-private clinical calculators & screeners (CKD-EPI 2021, AHA PREVENT 2024, FIB-4/FLI, Sampson-NIH 2020, WHO Asia-Pacific BMI/TDEE), 52 evidence-based health quizzes, localized Public Methodology Centers, and a zero-auth 12-tool Read-Only MCP (`https://healthvietnam.com/mcp`) for educational decision support.
+  - **License:** CC-BY-4.0
+
 ---
 
 ### 3. Diagnostic Assistance, Medical AI & Clinical Analytics
